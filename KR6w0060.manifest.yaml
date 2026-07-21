@@ -18,17 +18,17 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0060_000.yaml, hash: 'sha256:54823120d2a1a17dc62703b2577740948eb429478843b70520aa28b903f724f0'}
+  - {seq: 0, filename: KR6w0060_000.yaml, hash: 'sha256:94da69756523bd1939ffd9287047afbdd57649f635b9dd9092cf8c48c9103926'}
   - {seq: 1, filename: KR6w0060_001.yaml, hash: 'sha256:0fc2ff48d4b040296a4ea8839971bd6fe89325c173e5536ec8d3dc830f68beff'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0060_000.markers.yaml, hash: 'sha256:8f36bd779d20c22aa5b9f6f743481ad49c81b94190530d3f97cf3e452bb37a91'}
+  - {seq: 0, role: markers, filename: assets/KR6w0060_000.markers.yaml, hash: 'sha256:ffc340fe8a70103879be07606eba0d5d3cb3c45d1503b05ad49e0c13c0d4292b'}
   - {seq: 1, role: markers, filename: assets/KR6w0060_001.markers.yaml, hash: 'sha256:3eaf3da06c53317baf4b552a18a18b94a7541d9f801344a2c06278675d8d005f'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6w0060_D_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0060_D_000-mulu-2
     span:
-    - front
+    - body
     - 272
     - 272
   label: 目錄
@@ -1424,7 +1424,7 @@ table_of_contents:
   label: 跋
   type: mulu
   level: 1
-hash: sha256:46cc649e4b34745fb8e55e29933e8c5521b2167958eab63229778eb359379fbf
+hash: sha256:3929c6f40d193572d76268bb94233f28404f41158a0737917c7606e1f9351505
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
